@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我們的聖誕派對・小組計畫</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#263255;--paper:#F7EEDF;--card:#FFFBF4;--ink:#3A2518;--org:#F08C2E;--brick:#B5442E;--wood:#8B5A36;--stitch:#D9B98F;--soft:#7A6250;--ok:#2F7A4A;--py:#2E5E8C;--vi:#7A3E8C;--green:#3E6B4F}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'LXGW WenKai TC','Noto Sans TC',sans-serif;font-size:22px;line-height:1.5}
+header{background:var(--night);color:#FBF1E1;padding:16px 20px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1.3px,transparent 1.8px);background-size:36px 32px;opacity:.35}
+header>*{position:relative}
+header h1{margin:0;font-size:34px}header .sub{font-family:'Be Vietnam Pro',sans-serif;font-size:15px;color:#D6DCF0;margin:2px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.bar label{font-size:18px}.bar select{font:inherit;font-size:20px;padding:4px 8px;border-radius:10px;border:0}
+.tg{border:2px solid #FBF1E1;background:transparent;color:#FBF1E1;border-radius:999px;padding:4px 14px;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.tg.on{background:var(--org);border-color:var(--org)}
+.plaid{height:12px;background:repeating-linear-gradient(90deg,#B5442E 0 16px,#E9D8BE 16px 20px,#3E6B4F 20px 34px,#E9D8BE 34px 38px)}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;gap:8px;overflow-x:auto;padding:10px 14px;border-bottom:2px solid var(--stitch)}
+nav button{flex:none;border:2px solid var(--wood);background:#fff;color:var(--wood);border-radius:999px;padding:6px 16px;font:inherit;font-size:19px;font-weight:700;cursor:pointer}
+nav button.on{background:var(--brick);color:#fff;border-color:var(--brick)}
+nav button.ref{margin-left:auto;border-color:var(--green);color:var(--green)}nav button.ref.on{background:var(--green);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:12px 16px 80px}
+.sec{display:none}.sec.on{display:block}
+.card{background:var(--card);border:2px dashed var(--stitch);border-radius:20px;padding:18px 20px;margin:16px 0;box-shadow:0 5px 0 #E6D3B5}
+h2{margin:0 0 6px;font-size:28px;color:var(--brick)}
+h3{margin:14px 0 6px;font-size:23px;color:var(--night)}
+.pyl{display:none;font-family:'Be Vietnam Pro',sans-serif;font-size:15px;color:var(--py);font-weight:400;line-height:1.35}
+.vil{display:none;font-family:'Be Vietnam Pro',sans-serif;font-size:15px;color:var(--vi);font-weight:400;line-height:1.35}
+body.py .pyl,body.vi .vil{display:block}
+.chip .pyl,.chip .vil{font-size:12px}body.py .chip .pyl,body.vi .chip .vil{display:inline;margin-left:4px}
+.f{width:100%;padding:8px 12px;border:2px solid var(--wood);border-radius:12px;font:inherit;font-size:21px;background:#fff;color:var(--ink)}
+textarea.f{min-height:70px;resize:vertical}.f:focus{outline:3px solid var(--org)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.chip{border:2px solid var(--stitch);border-radius:999px;padding:3px 12px;font-size:19px;background:#fff;user-select:none}
+.chip[data-k]{cursor:pointer}.chip[data-k]:active{background:var(--org)}
+.btn{border:0;background:var(--brick);color:#fff;font:inherit;font-weight:700;font-size:21px;border-radius:14px;padding:10px 20px;cursor:pointer;margin:8px 8px 0 0}
+.btn.alt{background:var(--wood)}.btn.sm{font-size:17px;padding:6px 14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.base{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}@media(max-width:760px){.base{grid-template-columns:1fr 1fr}}
+.bc{background:#fff;border:2px solid var(--stitch);border-radius:16px;padding:10px 12px;text-align:center}
+.bc .ic{font-size:34px}.bc .v{font-size:26px;font-weight:700;color:var(--night)}
+.cond{background:var(--night);color:#FBF1E1;border-radius:18px;padding:16px 18px;min-height:110px;position:relative}
+.cond .no{font-family:'Be Vietnam Pro',sans-serif;font-size:14px;color:var(--org);font-weight:700}
+.cond .z{font-size:30px;font-weight:700}
+.cond .pyl{color:#BFD3F0}.cond .vil{color:#E6C6F0}
+.cond.empty{background:#E9DCC6;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:20px}
+th,td{border-bottom:2px dashed var(--stitch);padding:8px 6px;text-align:left;vertical-align:middle}
+th{color:var(--wood);font-size:17px}
+td input.f{padding:4px 8px;font-size:19px}
+.num{width:90px}.money{font-family:'Be Vietnam Pro',sans-serif;font-weight:700}
+.sum{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.sum>div{flex:1;min-width:180px;background:#fff;border:2px solid var(--stitch);border-radius:16px;padding:10px 14px}
+.sum .big{font-size:32px;font-weight:700;font-family:'Be Vietnam Pro',sans-serif}
+.over{color:#C0392B}.okc{color:var(--ok)}
+.ref{margin:6px 0;padding:8px 12px;border-left:6px solid var(--org);background:#FCEBD6;border-radius:8px}
+.script{background:#fff;border:3px solid var(--org);border-radius:18px;padding:16px 20px;font-size:26px;line-height:1.9}
+.script b{color:var(--brick)}
+.timer{font-family:'Be Vietnam Pro',sans-serif;font-size:64px;font-weight:700;color:var(--night)}
+.vote{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.vg{background:#fff;border:3px solid var(--stitch);border-radius:18px;padding:12px}
+.vg h3{margin:0 0 6px}.vg .nm{font-size:18px;color:var(--soft);min-height:26px}
+.vrow{display:flex;align-items:center;justify-content:space-between;margin:6px 0;font-size:19px}
+.vrow button{border:2px solid var(--wood);background:#fff;border-radius:10px;font:inherit;font-size:18px;width:38px;cursor:pointer}
+.vrow .c{font-family:'Be Vietnam Pro',sans-serif;font-weight:700;font-size:24px;min-width:34px;text-align:center}
+.win{border-color:var(--org);box-shadow:0 0 0 4px #F8C98F}
+.crown{color:var(--org);font-weight:700;font-size:16px}
+.hint{font-family:'Be Vietnam Pro',sans-serif;font-size:15px;color:#8A4E12;margin:6px 0 0}
+.tag{display:inline-block;background:var(--brick);color:#fff;border-radius:8px;padding:1px 10px;font-size:15px;font-family:'Be Vietnam Pro',sans-serif;font-weight:700}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
+.ck input[type=checkbox]{width:26px;height:26px;margin-top:4px;flex:none}
+.voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.voc div{background:#fff;border:2px solid var(--stitch);border-radius:14px;padding:8px 12px}
+.voc b{font-size:24px;color:var(--night)}
+</style></head><body>
+<header><h1>🎄 我們的聖誕派對</h1><p class="sub">Wǒmen de Shèngdàn pàiduì · Plan our class Christmas party · group work · 薔薇老師</p>
+<div class="bar"><label>班：<select id="cls"><option value="D">D 組（17 人）</option><option value="H">H 組（30 人）</option></select></label>
+<label>第幾組：<select id="grp"></select></label>
+<button class="tg" id="tpy">拼音</button><button class="tg" id="tvi">English</button></div></header>
+<div class="plaid"></div>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S={get(k,d){try{const v=localStorage.getItem('xp_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('xp_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const T=(z,p,v)=>`${z}${p?`<span class="pyl">${p}</span>`:''}${v?`<span class="vil">${v}</span>`:''}`;
+const NG=8;
+const BASE=[['👥','人數','rénshù','Number of people',()=>(S.get('cls','D')=='D'?17:30)+' 人'],['💰','預算','yùsuàn','Budget',()=>'NT$2,000'],['⏰','時間','shíjiān','Time',()=>'兩節課'],['🏫','地點','dìdiǎn','Place',()=>'教室']];
+const CARDS=[
+['預算少了五百塊。','Yùsuàn shǎo le wǔbǎi kuài.','The budget is NT$500 less (NT$1,500 left).',-500],
+['有三個同學不吃肉。','Yǒu sān ge tóngxué bù chī ròu.','Three classmates don’t eat meat.'],
+['只有一節課的時間。','Zhǐ yǒu yì jié kè de shíjiān.','You only have one class period.'],
+['不能叫外送。','Bù néng jiào wàisòng.','No food delivery.'],
+['每個人都要帶一樣東西來。','Měi ge rén dōu yào dài yí yàng dōngxi lái.','Everyone must bring one thing.'],
+['要有兩個國家的食物。','Yào yǒu liǎng ge guójiā de shíwù.','There must be food from two countries.'],
+['教室裡不能用火。','Jiàoshì lǐ bù néng yòng huǒ.','No fire or cooking in the classroom.'],
+['老師也要來，你們要準備一個節目。','Lǎoshī yě yào lái, nǐmen yào zhǔnbèi yí ge jiémù.','The teacher is coming too: prepare a show.'],
+['布置要用回收的東西。','Bùzhì yào yòng huíshōu de dōngxi.','Decorate with recycled things.'],
+['派對以後，教室要打掃得乾乾淨淨。','Pàiduì yǐhòu, jiàoshì yào dǎsǎo de gāngānjìngjìng.','After the party, the classroom must be spotless.'],
+['一定要有一個全班都能玩的遊戲。','Yídìng yào yǒu yí ge quán bān dōu néng wán de yóuxì.','There must be a game the whole class can play.'],
+['要邀請一位別班的同學。','Yào yāoqǐng yí wèi bié bān de tóngxué.','Invite one student from another class.']];
+const PRICE=[['大披薩','dà pīsà','1 個',400],['炸雞','zhájī','1 桶',500],['吐司（做三明治）','tǔsī','1 條',50],['火腿／起司','huǒtuǐ / qǐsī','1 包',90],['蛋糕','dàngāo','1 個',600],['大瓶飲料 2L','dà píng yǐnliào','1 瓶',50],['珍珠奶茶','zhēnzhū nǎichá','1 杯',60],['零食','língshí','1 大包',100],['水果','shuǐguǒ','1 盒',200],['氣球','qìqiú','1 包',60],['彩帶','cǎidài','1 卷',40],['聖誕帽','Shèngdàn mào','1 頂',30],['紙杯紙盤','zhǐbēi zhǐpán','1 包',80],['小禮物（抽獎）','xiǎo lǐwù (chōujiǎng)','1 個',100]];
+const TABS=[['① 抽籤','chōuqiān'],['② 計畫','jìhuà'],['③ 預算','yùsuàn'],['④ 條件檢查','tiáojiàn jiǎnchá'],['⑤ 上台說','shàng tái shuō'],['⑥ 投票','tóupiào']];
+let G=S.get('grp',1);const gk=()=>'g'+S.get('cls','D')+G;
+const GD=()=>S.get(gk(),{});const setGD=(k,v)=>{const d=GD();d[k]=v;S.set(gk(),d)};
+const budget=()=>2000+((GD().conds||[]).some(i=>CARDS[i]&&CARDS[i][3])?-500:0);
+const people=()=>S.get('cls','D')=='D'?17:30;
+
+// header controls
+$('#cls').value=S.get('cls','D');$('#cls').onchange=e=>{S.set('cls',e.target.value);render()};
+$('#grp').innerHTML=Array.from({length:NG},(_,i)=>`<option value="${i+1}">第 ${i+1} 組</option>`).join('');$('#grp').value=G;$('#grp').onchange=e=>{G=+e.target.value;S.set('grp',G);render()};
+const tog=(id,cls)=>{const b=$('#'+id);const f=v=>{document.body.classList.toggle(cls,v);b.classList.toggle('on',v);S.set(cls,v)};f(S.get(cls,false));b.onclick=()=>f(!document.body.classList.contains(cls))};
+tog('tpy','py');tog('tvi','vi');
+let tab=S.get('tab',0);
+$('#nav').innerHTML=TABS.map((t,i)=>`<button data-t="${i}">${t[0]}</button>`).join('')+`<button class="ref" data-t="6">生詞・句型</button>`;
+$$('#nav button').forEach(b=>b.onclick=()=>{tab=+b.dataset.t;S.set('tab',tab);render();scrollTo(0,0)});
+
+const fld=(k,ph,ta)=>ta?`<textarea class="f" data-g="${k}" placeholder="${ph||''}">${esc(GD()[k])}</textarea>`:`<input class="f" data-g="${k}" placeholder="${ph||''}" value="${esc(GD()[k])}">`;
+const chips=(k,ws)=>`<div class="chips">${ws.map(w=>`<span class="chip" data-k="${k}" data-w="${w[0]}">${T(w[0],w[1],w[2])}</span>`).join('')}</div>`;
+const condCard=(i,n)=>i==null?`<div class="cond empty"><div class="no">條件 ${n}</div><div class="z">？</div></div>`:`<div class="cond"><div class="no">條件 ${n}</div><div class="z">${T(CARDS[i][0],CARDS[i][1],CARDS[i][2])}</div></div>`;
+const baseHTML=()=>`<div class="base">${BASE.map(b=>`<div class="bc"><div class="ic">${b[0]}</div>${T(b[1],b[2],b[3])}<div class="v">${b[4]()}</div></div>`).join('')}</div>`;
+
+function sec0(){const d=GD(),c=d.conds||[];
+ const rows=Array.from({length:NG},(_,i)=>{const x=S.get('g'+S.get('cls','D')+(i+1),{});return `<tr><td><b>第 ${i+1} 組</b></td><td>${(x.conds||[]).map(j=>esc(CARDS[j][0])).join('<br>')||'—'}</td><td>${esc(x.mem)||'—'}</td></tr>`}).join('');
+ return `<div class="card"><h2>第 ${G} 組・派對的條件</h2>${T('','pàiduì de tiáojiàn','Party conditions')}
+ <h3>${T('每一組都一樣','měi yì zǔ dōu yíyàng','The same for every group')}</h3>${baseHTML()}
+ <h3>${T('你們組的兩個特別條件','nǐmen zǔ de liǎng ge tèbié tiáojiàn','Your group’s 2 special conditions')}</h3>
+ <div class="grid2">${condCard(c[0],1)}${condCard(c[1],2)}</div>
+ <button class="btn" onclick="draw()">🎲 抽兩個條件</button><button class="btn alt" onclick="clearG()">重來</button>
+ <h3>${T('或者自己選','huòzhě zìjǐ xuǎn','Or choose them (if the teacher draws on the TV)')}</h3>
+ <div class="grid2">${[0,1].map(n=>`<select class="f" onchange="pick(${n},this.value)"><option value="">條件 ${n+1}</option>${CARDS.map((x,i)=>`<option value="${i}" ${c[n]===i?'selected':''}>${x[0]}</option>`).join('')}</select>`).join('')}</div>
+ <h3>${T('組員','zǔyuán','Group members')}</h3>${fld('mem','名字 Names')}
+ <p class="hint">分組：三個條件（不同國籍・不同性別・不同班），至少要有兩個！ · Each group must match at least 2 of the 3 conditions.</p></div>
+ <div class="card"><h2>抽籤紀錄</h2>${T('','chōuqiān jìlù','Draw results')}<table><tr><th>組</th><th>條件</th><th>組員</th></tr>${rows}</table>
+ <button class="btn alt sm" onclick="if(confirmAll())resetAll()">全部重來</button></div>`}
+function draw(){const a=[...CARDS.keys()].sort(()=>Math.random()-.5).slice(0,2);setGD('conds',a);render()}
+function pick(n,v){const c=(GD().conds||[]).slice();c[n]=v===''?null:+v;setGD('conds',c);render()}
+function clearG(){setGD('conds',[]);render()}
+let armed=false;function confirmAll(){if(armed)return true;armed=true;event.target.textContent='再按一次確定 Press again';setTimeout(()=>{armed=false;render()},3000);return false}
+function resetAll(){for(let i=1;i<=NG;i++)S.set('g'+S.get('cls','D')+i,{});S.set('votes'+S.get('cls','D'),{});armed=false;render()}
+
+function sec1(){return `<div class="card"><h2>派對計畫</h2>${T('','pàiduì jìhuà','Party plan · everyone gives ideas for every part')}
+ <div class="grid2">${[0,1].map(n=>condCard((GD().conds||[])[n],n+1)).join('')}</div>
+ <h3>1. ${T('派對的名字','pàiduì de míngzi','Party name')}</h3>${fld('name','例：聖誕溫暖派對')}${chips('name',[['溫暖','wēnnuǎn'],['快樂','kuàilè'],['冬天','dōngtiān'],['團圓','tuányuán'],['國際','guójì']])}
+ <h3>2. ${T('什麼時候？幾點到幾點？','shénme shíhou? jǐ diǎn dào jǐ diǎn?','When? From what time to what time?')}</h3>${fld('time','例：十二月二十四號，第六、七節')}
+ <h3>3. ${T('怎麼布置教室？','zěnme bùzhì jiàoshì?','How will you decorate the classroom?')}</h3>${fld('deco','',1)}${chips('deco',[['氣球','qìqiú'],['燈','dēng'],['聖誕樹','Shèngdànshù'],['雪花','xuěhuā'],['卡片','kǎpiàn'],['彩帶','cǎidài'],['回收紙','huíshōu zhǐ'],['紙鍊','zhǐliàn']])}
+ <h3>4. ${T('吃什麼？喝什麼？','chī shénme? hē shénme?','What to eat? What to drink?')}</h3>${fld('food','',1)}${chips('food',[['披薩','pīsà'],['三明治','sānmíngzhì'],['蛋糕','dàngāo'],['水果','shuǐguǒ'],['零食','língshí'],['飲料','yǐnliào'],['素食','sùshí'],['越南春捲','Yuènán chūnjuǎn'],['泰國','Tàiguó'],['印尼','Yìnní']])}
+ <h3>5. ${T('玩什麼？有什麼活動？','wán shénme? yǒu shénme huódòng?','What games or activities?')}</h3>${fld('act','',1)}${chips('act',[['交換禮物','jiāohuàn lǐwù'],['唱歌','chàng gē'],['抽獎','chōujiǎng'],['猜謎','cāimí'],['比手畫腳','bǐ shǒu huà jiǎo'],['拍照','pāizhào'],['跳舞','tiàowǔ'],['倒數','dàoshǔ']])}
+ <h3>6. ${T('派對以前，要準備什麼？','pàiduì yǐqián, yào zhǔnbèi shénme?','What do you need to prepare before the party?')}</h3>${fld('prep','',1)}${chips('prep',[['買東西','mǎi dōngxi'],['收錢','shōu qián'],['做卡片','zuò kǎpiàn'],['邀請','yāoqǐng'],['打掃','dǎsǎo'],['借音響','jiè yīnxiǎng']])}
+ <p class="hint">Discuss every part together. Use 我建議…… / 好主意！ / 可是…… / 那這樣吧…… / 就這樣決定！</p></div>`}
+
+function sec2(){const d=GD();const it=d.items||[];const rows=it.map((r,i)=>`<tr><td><input class="f" data-it="${i}" data-c="n" value="${esc(r.n)}"></td><td><input class="f num" type="number" min="0" data-it="${i}" data-c="q" value="${esc(r.q)}"></td><td><input class="f num" type="number" min="0" data-it="${i}" data-c="p" value="${esc(r.p)}"></td><td class="money">${(+r.q||0)*(+r.p||0)}</td><td><button class="btn alt sm" onclick="delIt(${i})">✕</button></td></tr>`).join('');
+ const tot=it.reduce((s,r)=>s+(+r.q||0)*(+r.p||0),0),b=budget(),left=b-tot,per=Math.ceil(tot/people());
+ return `<div class="card"><h2>預算：我們的錢夠不夠？</h2>${T('','yùsuàn: wǒmen de qián gòu bú gòu?','Budget: do we have enough money?')}
+ <table><tr><th>${T('東西','dōngxi','Item')}</th><th>${T('數量','shùliàng','Quantity')}</th><th>${T('單價 NT$','dānjià','Unit price')}</th><th>${T('小計','xiǎojì','Subtotal')}</th><th></th></tr>${rows||'<tr><td colspan="5" style="color:var(--soft)">按下面的價格，加到表裡 · Tap a price below to add it</td></tr>'}</table>
+ <button class="btn sm" onclick="addIt()">＋ 加一行</button>
+ <div class="sum"><div>${T('預算','yùsuàn','Budget')}<div class="big">NT$${b}</div></div><div>${T('一共','yígòng','Total')}<div class="big">NT$${tot}</div></div><div>${(left>=0?T('還有','hái yǒu','Money left'):T('超過了！','chāoguò le!','Over budget!'))}<div class="big ${left>=0?'okc':'over'}">NT$${Math.abs(left)}</div></div><div>${T(`平分：${people()} 個人，每個人`,'píngfēn: měi ge rén','Split evenly: each person')}<div class="big">NT$${per||0}</div></div></div>
+ ${left<0?`<p class="hint over" style="font-size:18px">${T('錢不夠！要改計畫。','Qián bú gòu! Yào gǎi jìhuà.','Not enough money! Change your plan.')}</p>`:''}</div>
+ <div class="card"><h3>${T('參考價格（可以改）','cānkǎo jiàgé (kěyǐ gǎi)','Reference prices (you can change them)')}</h3>
+ <div class="chips">${PRICE.map((p,i)=>`<span class="chip" style="cursor:pointer" onclick="addIt(${i})">${p[0]} <b>${p[3]}</b>/${p[2].slice(2)}<span class="pyl">${p[1]}</span></span>`).join('')}</div></div>`}
+function items(){return (GD().items||[]).slice()}
+function addIt(i){const it=items();it.push(i==null?{n:'',q:1,p:0}:{n:PRICE[i][0],q:1,p:PRICE[i][3]});setGD('items',it);render()}
+function delIt(i){const it=items();it.splice(i,1);setGD('items',it);render()}
+
+function sec3(){const d=GD(),c=d.conds||[];
+ const list=[...BASE.map((b,i)=>({k:'b'+i,z:`${b[1]}：${b[4]()}`,p:b[2],v:b[3]})),...c.filter(x=>x!=null).map((x,i)=>({k:'c'+i,z:CARDS[x][0],p:CARDS[x][1],v:CARDS[x][2]}))];
+ return `<div class="card"><h2>條件檢查：我們都做到了嗎？</h2>${T('','tiáojiàn jiǎnchá: wǒmen dōu zuòdào le ma?','Check: does your plan meet every condition?')}
+ <p class="hint">For each condition: tick ✓ and write one “我們……” sentence explaining how your plan meets it.</p>
+ ${list.map(x=>`<div class="ck"><input type="checkbox" data-gc="${x.k}" ${d['ok_'+x.k]?'checked':''}><div style="flex:1"><b>${x.z}</b>${T('',x.p,x.v)}${fld('how_'+x.k,'我們……')}</div></div>`).join('')}
+ <div class="ref">${T('因為有三個同學不吃肉，所以我們買了……','Yīnwèi yǒu sān ge tóngxué bù chī ròu, suǒyǐ wǒmen mǎi le ……','Because three classmates don’t eat meat, we bought …')}</div>
+ <div class="ref">${T('我們的預算只有……，所以我們不買……，我們自己……','Wǒmen de yùsuàn zhǐ yǒu ……, suǒyǐ wǒmen bù mǎi ……, wǒmen zìjǐ ……','Our budget is only …, so we won’t buy …, we’ll make … ourselves.')}</div></div>`}
+
+function sec4(){const d=GD(),it=d.items||[],tot=it.reduce((s,r)=>s+(+r.q||0)*(+r.p||0),0),per=Math.ceil(tot/people());
+ const v=k=>esc(d[k])||'＿＿';
+ return `<div class="card"><h2>上台說：介紹我們的派對</h2>${T('','shàng tái shuō: jièshào wǒmen de pàiduì','Present your party')}
+ <p class="hint">Every member says at least 2 sentences. The group must use all 3 patterns. Time: 2 minutes.</p>
+ <div class="script">
+ 大家好！我們是第 ${G} 組。我們的派對叫「<b>${v('name')}</b>」。<br>
+ 時間是 <b>${v('time')}</b>。<br>
+ 每到聖誕節的時候，大家就想<b>${esc(d.s1)||'＿＿'}</b>，所以我們要在教室<b>${v('deco')}</b>。<br>
+ 我們的派對不但有 <b>${v('food')}</b>，而且還有 <b>${v('act')}</b>。<br>
+ 跟 <b>${esc(d.s2a)||'＿＿'}</b> 比起來，<b>${esc(d.s2b)||'＿＿'}</b> 比較 <b>${esc(d.s2c)||'＿＿'}</b>，所以我們選了它。<br>
+ 我們一共花 <b>NT$${tot}</b>，${people()} 個人平分，每個人 <b>NT$${per||0}</b>。<br>
+ 歡迎大家來！請投我們一票！</div>
+ <div class="grid2" style="margin-top:12px"><div>${T('每到聖誕節的時候，大家就想……','Měi dào Shèngdànjié de shíhou, dàjiā jiù xiǎng ……','Every Christmas, everyone wants to …')}${fld('s1','例：跟朋友一起慶祝')}</div>
+ <div>${T('跟 A 比起來，B 比較……','Gēn A bǐ qǐlái, B bǐjiào ……','Compared with A, B is more …')}<div style="display:flex;gap:6px">${fld('s2a','A：叫披薩')}${fld('s2b','B：自己做')}${fld('s2c','便宜')}</div></div></div>
+ <p class="hint">The bold parts come from tabs ② and ③. Change them there and the script updates.</p></div>
+ <div class="card" style="text-align:center"><h3>${T('計時','jìshí','Timer')}</h3><div class="timer" id="tm">2:00</div>
+ <button class="btn" onclick="tStart()">開始</button><button class="btn alt" onclick="tReset()">重來</button></div>`}
+let tt=null,tl=120;function tShow(){const e=$('#tm');if(e)e.textContent=`${Math.floor(tl/60)}:${String(tl%60).padStart(2,'0')}`}
+function tStart(){if(tt)return;tt=setInterval(()=>{tl=Math.max(0,tl-1);tShow();if(!tl){clearInterval(tt);tt=null;$('#tm')&&($('#tm').style.color='#C0392B')}},1000)}
+function tReset(){clearInterval(tt);tt=null;tl=120;tShow();$('#tm')&&($('#tm').style.color='')}
+
+const AW=[['最好玩','zuì hǎowán','Most fun'],['最省錢','zuì shěng qián','Best value'],['最有創意','zuì yǒu chuàngyì','Most creative']];
+function sec5(){const vk='votes'+S.get('cls','D'),V=S.get(vk,{});const g=(i,a)=>V[i+'_'+a]||0;
+ const best=AW.map((_,a)=>{let m=0;for(let i=1;i<=NG;i++)m=Math.max(m,g(i,a));return m});
+ return `<div class="card"><h2>投票：哪一組的派對最好？</h2>${T('','tóupiào: nǎ yì zǔ de pàiduì zuì hǎo?','Vote: which group’s party is the best?')}
+ <p class="hint">Everyone has 3 votes (one per award) and can’t vote for their own group. The teacher taps ＋ to count. Give a reason: 我投第＿組，因為他們的派對不但……，而且……</p>
+ <div class="vote">${Array.from({length:NG},(_,k)=>{const i=k+1,x=S.get('g'+S.get('cls','D')+i,{});const wins=AW.filter((_,a)=>best[a]>0&&g(i,a)==best[a]);
+ return `<div class="vg ${wins.length?'win':''}"><h3>第 ${i} 組</h3><div class="nm">${esc(x.name)||''}</div>${AW.map((w,a)=>`<div class="vrow"><span>${T(w[0],w[1],w[2])}</span><span style="display:flex;gap:6px;align-items:center"><button onclick="vt(${i},${a},-1)">−</button><span class="c">${g(i,a)}</span><button onclick="vt(${i},${a},1)">＋</button></span></div>`).join('')}${wins.length?`<div class="crown">🏆 ${wins.map(w=>w[0]).join('・')}</div>`:''}</div>`}).join('')}</div></div>`}
+function vt(i,a,d){const vk='votes'+S.get('cls','D'),V=S.get(vk,{});V[i+'_'+a]=Math.max(0,(V[i+'_'+a]||0)+d);S.set(vk,V);render()}
+
+function sec6(){const W=[['派對','pàiduì','party'],['布置','bùzhì','to decorate'],['準備','zhǔnbèi','to prepare'],['預算','yùsuàn','budget'],['平分','píngfēn','to split evenly'],['分工','fēngōng','to divide the work'],['邀請','yāoqǐng','to invite'],['交換禮物','jiāohuàn lǐwù','gift exchange'],['慶祝','qìngzhù','to celebrate'],['熱鬧','rènao','lively'],['省錢','shěng qián','to save money'],['創意','chuàngyì','creativity'],['素食','sùshí','vegetarian food'],['外送','wàisòng','food delivery'],['回收','huíshōu','to recycle'],['條件','tiáojiàn','condition']];
+ const P=[['跟 A 比起來，B 比較……','Gēn A bǐ qǐlái, B bǐjiào ……','Compared with A, B is more …'],['不但……，而且（還）……','Búdàn ……, érqiě (hái) ……','Not only … but also …'],['每到……的時候，……就……','Měi dào …… de shíhou, …… jiù ……','Every time … comes, …']];
+ const U=[['我建議……','Wǒ jiànyì ……','I suggest …'],['好主意！','Hǎo zhǔyì!','Good idea!'],['可是……','Kěshì ……','But …'],['你覺得怎麼樣？','Nǐ juéde zěnmeyàng?','What do you think?'],['那這樣吧，……','Nà zhèyàng ba, ……','OK, how about this …'],['好，就這樣決定！','Hǎo, jiù zhèyàng juédìng!','OK, it’s decided!']];
+ return `<div class="card"><h2>生詞</h2><div class="voc">${W.map(w=>`<div><b>${w[0]}</b><span class="pyl">${w[1]}</span><span class="vil">${w[2]}</span></div>`).join('')}</div></div>
+ <div class="card"><h2>句型</h2>${P.map(p=>`<div class="ref">${T(p[0],p[1],p[2])}</div>`).join('')}</div>
+ <div class="card"><h2>討論的時候</h2>${T('','tǎolùn de shíhou','When you discuss')}${U.map(p=>`<div class="ref">${T(p[0],p[1],p[2])}</div>`).join('')}</div>`}
+
+const SECS=[sec0,sec1,sec2,sec3,sec4,sec5,sec6];
+function render(){$('#grp').value=G;$$('#nav button').forEach(b=>b.classList.toggle('on',+b.dataset.t===tab));
+ $('#main').innerHTML=SECS[tab]();
+ $$('[data-g]').forEach(e=>e.oninput=()=>{setGD(e.dataset.g,e.value)});
+ $$('.chip[data-k]').forEach(c=>c.onclick=()=>{const el=document.querySelector(`[data-g="${c.dataset.k}"]`);el.value+=(el.value&&!/[、，,\s]$/.test(el.value)?'、':'')+c.dataset.w;setGD(c.dataset.k,el.value)});
+ $$('[data-it]').forEach(e=>e.onchange=()=>{const it=items();it[+e.dataset.it][e.dataset.c]=e.value;setGD('items',it);render()});
+ $$('[data-gc]').forEach(e=>e.onchange=()=>setGD('ok_'+e.dataset.gc,e.checked));
+ if(tab==4)tShow()}
+render();
+</script></body></html>
